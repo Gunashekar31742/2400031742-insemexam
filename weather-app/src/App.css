@@ -1,0 +1,16 @@
+.App input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.App button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.App button:hover {
+  background-color: #45a049;
+}
