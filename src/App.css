@@ -1,0 +1,71 @@
+/* App.css - Weather App Styles */
+
+/* Full-page center alignment */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #e0f7fa; /* Page background color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Main container */
+.app-container {
+  padding: 40px 50px;
+  border-radius: 12px;
+  /* Removed background color */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 360px;
+}
+
+/* Heading */
+.app-container h1 {
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+/* Input section */
+.input-section {
+  margin-bottom: 25px;
+}
+
+.input-section input[type="text"] {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #b2dfdb;
+  border-radius: 6px;
+  margin-right: 10px;
+  outline: none;
+}
+
+.input-section button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #00796b;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.input-section button:hover {
+  background-color: #004d40;
+}
+
+/* Weather info */
+.weather-info {
+  margin-top: 20px;
+  color: #333333;
+}
+
+.weather-info h2 {
+  margin-bottom: 10px;
+}
+
+.weather-info p {
+  margin: 4px 0;
+}
